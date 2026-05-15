@@ -1,0 +1,39 @@
+{
+  "name": "ai4dyna-assistant",
+  "version": "1.0.0",
+  "description": "Connect to a deployed AI4dyna server to analyze LS-DYNA K files: parse structure, geometry, topology, contacts, diagnostics, manual RAG, and AI-driven QA.",
+  "author": {
+    "name": "AI4dyna",
+    "url": "https://github.com/ai4dyna"
+  },
+  "license": "MIT",
+  "keywords": [
+    "ls-dyna",
+    "k-file",
+    "cae",
+    "fea",
+    "geometry",
+    "topology",
+    "rag",
+    "simulation",
+    "agent"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "AI4dyna K-File Analyzer",
+    "shortDescription": "Analyze LS-DYNA K models via remote AI4dyna API",
+    "longDescription": "Upload or reference LS-DYNA K files, then use the AI4dyna remote API to parse, inspect diagnostics, analyze geometry/topology, query the LS-DYNA manual knowledge base, and get AI-driven engineering answers.",
+    "developerName": "AI4dyna",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Analyze this K file with AI4dyna",
+      "What parts and contacts are in this model?",
+      "Check this K file for potential issues"
+    ],
+    "brandColor": "#1E40AF"
+  }
+}

@@ -1,0 +1,17 @@
+interface:
+  display_name: "AI4dyna K-File Analyzer"
+  short_description: "Upload and analyze LS-DYNA K files via remote AI4dyna API — structure, geometry, contacts, diagnostics, manual RAG"
+  brand_color: "#1E40AF"
+  default_prompt: "Use $ai4dyna-k-analysis to analyze this LS-DYNA K file with the remote AI4dyna server."
+
+policy:
+  allow_implicit_invocation: true
+
+configuration:
+  base_url:
+    description: "AI4dyna server URL (e.g. http://localhost:8013 or public URL)"
+    required: true
+    default: "http://127.0.0.1:8013"
+  api_key:
+    description: "API key or user_id for authentication"
+    required: true
